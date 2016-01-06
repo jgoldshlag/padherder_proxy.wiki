@@ -11,21 +11,21 @@ Here are the detailed, step by step instructions for people having trouble:
 This step only needs to be done once.
 ## iOS
 1) Navigate to the ‘Settings’ app and tap on ‘Wi-Fi’
-![Step 1](https://dontshootx.com/proxyserveriOS-stepone.png)
+![Step 1](http://dontshootx.com/proxyserveriOS-stepone.png)
 2) Tap on the wifi network you are currently connected to
-![Step 2](https://dontshootx.com/proxyserveriOS-steptwo.png)
+![Step 2](http://dontshootx.com/proxyserveriOS-steptwo.png)
 3) This next page will display all of your network information, for the network you are connected to. Scroll down to the ‘HTTP Proxy’ settings and tap ‘Manual’.
-![Step 3](https://dontshootx.com/proxyserveriOS-stepthree.png)
+![Step 3](http://dontshootx.com/proxyserveriOS-stepthree.png)
 4) You will now see 3 new boxes. Fill in the address displayed by the padherder proxy app, which should be something like '192.168.1.123', and for port fill in '8080'. Leave Authentication off
-![Step 4](https://dontshootx.com/proxyserveriOS-stepfour.png)
+![Step 4](http://dontshootx.com/proxyserveriOS-stepfour.png)
 5) Tap the home button, and go to Safari. Type in "mitm.it" in the address field at the top. You should see something like this:
-![Certificate install](https://dontshootx.com/certinstall-webapp.png)
+![Certificate install](http://dontshootx.com/certinstall-webapp.png)
 6) Tap iOS and you will be asked to install the profile
-![Install Profile](https://dontshootx.com/iPhoneInstallos71.png)
+![Install Profile](http://dontshootx.com/iPhoneInstallos71.png)
 7) Tap Install and you will get a warning
-![warning](https://dontshootx.com/iPhoneInstallos72.png)
+![warning](http://dontshootx.com/iPhoneInstallos72.png)
 8) Tap Install Now, it will ask you for your lock screen passcode or password, enter those and you should end up something like this
-![installed](https://dontshootx.com/iPhoneInstallos75.png)
+![installed](http://dontshootx.com/iPhoneInstallos75.png)
 9) Click Done, and go back and remove the HTTP proxy (set it back to Auto)
 
 ## Android
