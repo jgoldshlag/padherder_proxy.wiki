@@ -47,7 +47,7 @@ This step only needs to be done once.
 9) Click Done, and go back and remove the HTTP proxy (set it back to Auto)
 
 ## Android
-I don't have an Android device, it should be similar to the iOS instructions above
+I don't have an Android device, but a kind user on reddit (nanaki989) made a picture guide [here](http://imgur.com/a/vHjKl)
 
 # Every time you want to sync
 1) Close PAD completely.
